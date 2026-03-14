@@ -1,16 +1,21 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**0x-cinder/0x-cinder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# `0x-cinder` 
+### Full-Stack Architect & Security Enthusiast
 
-Here are some ideas to get you started:
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+
+## ⚡ The Core
+I build scalable systems, secure infrastructures, and clean interfaces. I don’t just write code; I design solutions for complex environments. 
+
+- **Back-end:** .NET (C# / VB) | Java (Spring Boot / JPA) | Python
+- **Front-end:** Angular | Ionic | TypeScript
+- **Cloud & Ops:** Azure | Docker | K8s | Vagrant
+- **Security:** OSINT | Web Hacking | Network Defense
+
+---
+> `> if (no_code) { return no_problems; }`
+---
+</div>
